@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Ádám Zsolt - Gyakorlat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Elrendezés a buborékoknak */
+        .bubbles-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Kezdőlap</a>
+    <a href="ipinfo.html">Ipari Informatika</a>
+    <a href="elektro.html">Elektro</a>
+    <a href="gyakorlat.html" class="active">Gyakorlat</a>
+    <a href="rolam.html">Rólam</a>
+</nav>
+
+<div class="welcome-container">
+    <h1>Gyakorlati Projektek</h1>
+    <h2>
+        Itt megtekinthető a 2025-ös szakmai gyakorlatom legnagyobb projektje, amely során egy Arduino-alapú Smart Home rendszert építettem a KS0085 Keyestudio Smart Home Kit segítségével.
+    </h2>
+     
+
+<div class="bubbles-wrapper">
+
+    <div class="bubble" id="smarthome" onclick="openBubble('smarthome')">
+        <div class="close-btn" onclick="closeBubble('smarthome', event)">✖</div>
+        
+        <img src="Képernyőkép 2026-02-09 105600.png" alt="Smart Home Projekt" style="width:100%; cursor:pointer;">
+
+        <div class="bubble-title">Arduino Smart Home Projekt</div>
+        
+        <div class="content">
+            <p>
+                A projekt célja egy Arduino-alapú Smart Home rendszer megismerése és
+                gyakorlati megvalósítása volt a KS0085 Keyestudio Smart Home Kit segítségével.
+            </p>
+            <p>
+                A feladatok során az alapvető elektronikai alkatrészekkel, szenzorokkal, 
+                motorokkal és kommunikációs modulokkal ismerkedtünk meg.
+            </p>
+            <p>
+                A projekt végén az egyes modulok egy bővíthető okosotthon-rendszerbe
+                kerültek integrálásra.
+            </p>
+            
+            <div style="margin-top: 20px;">
+                Letöltheted itt: 
+                <a class="download" href="doksi.docx" download>Letöltés (Dokumentáció)</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function openBubble(id) {
+        const bubble = document.getElementById(id);
+        if (!bubble.classList.contains("open")) {
+            bubble.classList.add("open");
+        }
+    }
+
+    function closeBubble(id, event) {
+        event.stopPropagation();
+        document.getElementById(id).classList.remove("open");
+    }
+</script>
+
+</body>
+</html>

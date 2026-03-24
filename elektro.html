@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Ádám Zsolt - Elektro</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* A gyakorlat.html-en is használt középre igazító tároló */
+        .bubbles-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Kezdőlap</a>
+    <a href="ipinfo.html">Ipari Informatika</a>
+    <a href="elektro.html" class="active">Elektro</a>
+    <a href="gyakorlat.html">Gyakorlat</a>
+    <a href="rolam.html">Rólam</a>
+</nav>
+
+<div class="welcome-container">
+    <h1>Elektrotechnikai Mérések</h1>
+    <h2>
+        Itt látható néhány jegyzőkönyvem az elektrotechnika gyakorlatokból, amelyek során különböző áramköröket és mérési technikákat vizsgáltunk meg.
+    </h2>
+
+<div class="bubbles-wrapper">
+
+    <div class="bubble" id="negypolus" onclick="openBubble('negypolus')">
+        <div class="close-btn" onclick="closeBubble('negypolus', event)">✖</div>
+        
+        <div class="bubble-title">Négypólus mérési jegyzőkönyv</div>
+        
+        <div class="content">
+            <p>
+                A mérés során egy ellenállásokból álló hálózat <b>z, y és h paramétereit</b> határoztuk meg. 
+            </p>
+            <p>
+    A mérés során alkalmazott ellenálláshálózatot három meghatározó komponens alkotta: 
+    egy <strong>1,8 k&Omega;</strong>-os (R_1), egy <strong>1 k&Omega;</strong>-os (R_2), 
+    valamint egy <strong>2,2 k&Omega;</strong>-os (R_3) ellenállás. 
+</p>
+<p>
+    Az áramkör analízise során kapott mérési eredmények – kiemelve a 
+    <strong>0,8 k&Omega;</strong> értéket mutató <em>z<sub>11</sub></em> paramétert – 
+    szoros egyezést mutattak az elméleti számításokkal. Ez az eredmény egyértelműen 
+    igazolja a mérési összeállítás pontosságát és a hálózat elvárt működését.
+</p>
+            <p>
+                A kiértékelés alapján a digitális szimuláció pontosan követte az elméleti modellt.
+            </p>
+            
+            <div style="margin-top: 20px;">
+                Jegyzőkönyv letöltése: 
+                <a class="download" href="negypolus.docx" download>Letöltés (.docx)</a>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="bubble" id="egyeniranyito" onclick="openBubble('egyeniranyito')">
+        <div class="close-btn" onclick="closeBubble('egyeniranyito', event)">✖</div>
+        <div class="bubble-title">Egyenirányító áramkörök vizsgálata</div>
+        <div class="content">
+            <p>
+                A jegyzőkönyv az egyutas, a kétutas és a hídkapcsolású (Graetz) egyenirányítók működését mutatja be szimulációs környezetben. 
+                A feladat során vizsgáltuk a jelalakok változását oszcilloszkóppal, külön kitérve a szűrőkondenzátor feszültséksimító hatására.
+            </p>
+                A mérés igazolta, hogy míg az egyutas kapcsolás csak a periódus felében vezet, a kétutas megoldások hatékonyabb kihasználást és simább kimeneti egyenfeszültséget biztosítanak. 
+                A kiértékelés megerősítette a diódák alapvető szerepét a váltakozó áram átalakításában.
+            <p>
+                
+            </p>
+            <div style="margin-top: 20px;">
+                Jegyzőkönyv letöltése: 
+                <a class="download" href="Egyenirányítók.docx" download>Letöltés (.docx)</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="bubble" id="logikai_halozat" onclick="openBubble('logikai_halozat')">
+        <div class="close-btn" onclick="closeBubble('logikai_halozat', event)">✖</div>
+        <div class="bubble-title">Kombinációs hálózatok tervezése</div>
+        <div class="content">
+            <p>
+                A mérés célja összetett logikai feladatok (például egy bizottsági szavazógép és egy riasztórendszer) megvalósítása volt alapvető kapuáramkörökkel. 
+                A tervezés során igazságtáblázatokat, sorszámos alakokat és Karnaugh-táblás minimalizálást alkalmaztunk a legegyszerűbb áramköri forma eléréséhez.
+            </p>
+
+            <p>
+                A hálózatokat ÉS/VAGY, valamint univerzális NAND kapukkal is megvalósítottuk, ellenőrizve a logikai függvények helyes működését. 
+                Az eredmények bizonyították a digitális hálózatok tervezési módszereinek pontosságát a gyakorlati megvalósítás során.
+            </p>
+           <div style="margin-top: 20px;">
+                Jegyzőkönyv letöltése: 
+                <a class="download" href="logikai.docx" download>Letöltés (.docx)</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // A jól bevált nyitó/záró funkciók
+    function openBubble(id) {
+        const bubble = document.getElementById(id);
+        if (!bubble.classList.contains("open")) {
+            bubble.classList.add("open");
+        }
+    }
+
+    function closeBubble(id, event) {
+        event.stopPropagation();
+        document.getElementById(id).classList.remove("open");
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Rólam</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .profile-card {
+            
+            max-width: 800px;
+            display: flex;
+            align-items: center; /* Függőlegesen középre igazítja a szöveget és képet */
+            gap: 30px; /* Távolság a szöveg és a kép között */
+            padding: 30px;
+            border-radius: 15px;
+            
+        }
+
+        .text-content {
+            flex: 1; /* Elfoglalja a maradék helyet a kép mellett */
+        }
+
+        h1 {
+            color: #ffffff;
+            margin-top: 0;
+            
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .profile-pic {
+            width: 250px;
+            height: auto;
+            border-radius: 20px; /* Itt állítjuk be a lekerekített sarkokat */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            object-fit: cover;
+            
+        }
+
+        /* Mobil nézet: ha kicsi a képernyő, egymás alá rakja őket */
+        @media (max-width: 600px) {
+            .profile-card {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .profile-pic {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Kezdőlap</a>
+    <a href="ipinfo.html" >Ipari Informatika</a>
+    <a href="elektro.html">Elektro</a>
+    <a href="gyakorlat.html">Gyakorlat</a>
+    <a href="rolam.html" class="active">Rólam</a>
+</nav>
+
+<div class="welcome-container">
+<div class="profile-card">
+        <div class="text-content">
+            <h1>Rólam</h1>
+            <p>Ádám Zsolt vagyok, 20 éves, a <a href="https://trefort.eu" target="_blank" class="school-link">
+                BMSZC Trefort Ágoston Két Tanítási Nyelvű Technikum
+            </a> végzős tanulója.</p>
+            <p>A 2020 és 2026 közötti tanulmányaim során mélyebben is megismerkedhettem az elektrotechnika és az ipari informatika világával. 
+                Ez az időszak rávilágított arra, hogy ez a két terület nemcsak kiegészíti egymást, hanem a modern ipar alapköveit is jelenti.</p>
+            <p>A képzés alatt szerzett tapasztalatok – a logikai hálózatok tervezésétől az MQTT-alapú IoT megoldásokig – megerősítettek abban, hogy ezen az úton szeretnék továbbfejlődni. 
+                Célom, hogy a hardveres alapismereteimet és a szoftveres vezérlési tudásomat ötvözve hatékony, innovatív megoldásokat hozzak létre az ipari automatizálás területén.</p>
+    
+        <img src="IMG_1493 (3).jpeg" alt="Ádám Zsolt" class="profile-pic">
+    </div>
+    </div>
+
+</body>
+</html>
